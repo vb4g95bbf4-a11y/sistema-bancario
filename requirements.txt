@@ -1,0 +1,1 @@
+# Sin dependencias externas: solo biblioteca estándar (tkinter, sqlite3, unittest).
